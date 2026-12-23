@@ -14,22 +14,22 @@ I build Flutter apps and take them all the way to the store: design, code, tests
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/kamsoura.png" width="52" alt="KamSoura icon"><br><a href="https://play.google.com/store/apps/details?id=app.kamsoura"><b>KamSoura</b></a><br>AI calorie tracker for Arabic food. Snap a plate, get its calories.<br><sub>Flutter · BLoC · Supabase · Claude API</sub></td>
-<td width="50%" valign="top"><img src="assets/englizyati.png" width="52" alt="Englizyati icon"><br><a href="https://play.google.com/store/apps/details?id=app.englizyati"><b>Englizyati</b></a><br>English speaking practice with AI and speech-to-text.<br><sub>Flutter · Claude API · Speech-to-text</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/kamsoura-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/kamsoura-showcase/main/images/cover.png" width="100%" alt="KamSoura: AI calorie tracker for Arabic food"></a><br><b>KamSoura</b> · AI calorie tracker for Arabic food<br><a href="https://play.google.com/store/apps/details?id=app.kamsoura">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/kamsoura-showcase">Screens and details</a></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/nazzel-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/nazzel-showcase/main/images/cover.png" width="100%" alt="Nazzel: Video saver, 1,000+ downloads, 4.5★"></a><br><b>Nazzel</b> · Video saver, 1,000+ downloads, 4.5★<br><a href="https://play.google.com/store/apps/details?id=app.nazzel">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/nazzel-showcase">Screens and details</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/nazzel.png" width="52" alt="Nazzel icon"><br><a href="https://play.google.com/store/apps/details?id=app.nazzel"><b>Nazzel</b></a><br>Video saver with background downloads. 1,000+ downloads, 4.5★.<br><sub>Flutter · BLoC · sqflite</sub></td>
-<td width="50%" valign="top"><img src="assets/novamodest.png" width="52" alt="NovaModest icon"><br><a href="https://play.google.com/store/apps/details?id=com.novamodest.store"><b>NovaModest</b></a><br>Fashion store for a client in Saudi Arabia, with an admin dashboard.<br><sub>Flutter · BLoC · Supabase</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/novamodest-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/novamodest-showcase/main/images/cover.png" width="100%" alt="NovaModest: Fashion store for a client in Saudi Arabia"></a><br><b>NovaModest</b> · Fashion store for a client in Saudi Arabia<br><a href="https://play.google.com/store/apps/details?id=com.novamodest.store">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/novamodest-showcase">Screens and details</a></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/englizyati-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/englizyati-showcase/main/images/cover.png" width="100%" alt="Englizyati: English speaking practice with an AI partner"></a><br><b>Englizyati</b> · English speaking practice with an AI partner<br><a href="https://play.google.com/store/apps/details?id=app.englizyati">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/englizyati-showcase">Screens and details</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/weino.png" width="52" alt="Weino Driver icon"><br><a href="https://play.google.com/store/apps/details?id=app.weino.driver"><b>Weino Driver</b></a><br>Driver app of a food delivery system, with live location (demo project).<br><sub>Flutter · Riverpod · Supabase · MapLibre</sub></td>
-<td width="50%" valign="top"><img src="assets/dhaw.png" width="52" alt="Dhaw icon"><br><a href="https://play.google.com/store/apps/details?id=app.dhaw"><b>Dhaw</b></a><br>Solar battery monitor over Bluetooth LE.<br><sub>Flutter · Bluetooth LE</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/weino-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/weino-showcase/main/images/cover.png" width="100%" alt="Weino: Food delivery system with live tracking (demo project)"></a><br><b>Weino</b> · Food delivery system with live tracking (demo project)<br><a href="https://play.google.com/store/apps/details?id=app.weino.driver">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/weino-showcase">Screens and details</a></td>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/dhaw-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/dhaw-showcase/main/images/cover.png" width="100%" alt="Dhaw: Solar battery monitor over Bluetooth"></a><br><b>Dhaw</b> · Solar battery monitor over Bluetooth<br><a href="https://play.google.com/store/apps/details?id=app.dhaw">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/dhaw-showcase">Screens and details</a></td>
 </tr>
 </table>
 
 **Team project:** Wasiati, a digital Islamic will platform. I built the Flutter frontend: Riverpod, Passkey/WebAuthn sign-in and Stripe billing. Top 50 of 500+ at the Gaza Stars competition.
 
-The source of these apps is private. I am happy to walk you through the code on a call.
+The source of these apps is private. For a public code sample, see [coffee-app](https://github.com/EzzdeenShamaly/coffee-app). I am also happy to walk you through the private code on a call.
 
 ## How I work
 
