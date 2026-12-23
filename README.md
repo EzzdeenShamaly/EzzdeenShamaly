@@ -14,16 +14,16 @@ I build Flutter apps and take them all the way to the store: design, code, tests
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/kamsoura.png" width="56" align="left" hspace="12" alt="KamSoura icon"><a href="https://play.google.com/store/apps/details?id=app.kamsoura"><b>KamSoura</b></a><br>AI calorie tracker for Arabic food. Snap a plate, get its calories.<br><sub>Flutter · BLoC · Supabase · Claude API</sub></td>
-<td width="50%" valign="top"><img src="assets/englizyati.png" width="56" align="left" hspace="12" alt="Englizyati icon"><a href="https://play.google.com/store/apps/details?id=app.englizyati"><b>Englizyati</b></a><br>English speaking practice with AI and speech-to-text.<br><sub>Flutter · Claude API · Speech-to-text</sub></td>
+<td width="50%" valign="top"><img src="assets/kamsoura.png" width="52" alt="KamSoura icon"><br><a href="https://play.google.com/store/apps/details?id=app.kamsoura"><b>KamSoura</b></a><br>AI calorie tracker for Arabic food. Snap a plate, get its calories.<br><sub>Flutter · BLoC · Supabase · Claude API</sub></td>
+<td width="50%" valign="top"><img src="assets/englizyati.png" width="52" alt="Englizyati icon"><br><a href="https://play.google.com/store/apps/details?id=app.englizyati"><b>Englizyati</b></a><br>English speaking practice with AI and speech-to-text.<br><sub>Flutter · Claude API · Speech-to-text</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/nazzel.png" width="56" align="left" hspace="12" alt="Nazzel icon"><a href="https://play.google.com/store/apps/details?id=app.nazzel"><b>Nazzel</b></a><br>Video saver with background downloads. 1,000+ downloads, 4.5★.<br><sub>Flutter · BLoC · sqflite</sub></td>
-<td width="50%" valign="top"><img src="assets/novamodest.png" width="56" align="left" hspace="12" alt="NovaModest icon"><a href="https://play.google.com/store/apps/details?id=com.novamodest.store"><b>NovaModest</b></a><br>Fashion store for a client in Saudi Arabia, with an admin dashboard.<br><sub>Flutter · BLoC · Supabase</sub></td>
+<td width="50%" valign="top"><img src="assets/nazzel.png" width="52" alt="Nazzel icon"><br><a href="https://play.google.com/store/apps/details?id=app.nazzel"><b>Nazzel</b></a><br>Video saver with background downloads. 1,000+ downloads, 4.5★.<br><sub>Flutter · BLoC · sqflite</sub></td>
+<td width="50%" valign="top"><img src="assets/novamodest.png" width="52" alt="NovaModest icon"><br><a href="https://play.google.com/store/apps/details?id=com.novamodest.store"><b>NovaModest</b></a><br>Fashion store for a client in Saudi Arabia, with an admin dashboard.<br><sub>Flutter · BLoC · Supabase</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/weino.png" width="56" align="left" hspace="12" alt="Weino Driver icon"><a href="https://play.google.com/store/apps/details?id=app.weino.driver"><b>Weino Driver</b></a><br>Driver app of a food delivery system, with live location (demo project).<br><sub>Flutter · Riverpod · Supabase · MapLibre</sub></td>
-<td width="50%" valign="top"><img src="assets/dhaw.png" width="56" align="left" hspace="12" alt="Dhaw icon"><a href="https://play.google.com/store/apps/details?id=app.dhaw"><b>Dhaw</b></a><br>Solar battery monitor over Bluetooth LE.<br><sub>Flutter · Bluetooth LE</sub></td>
+<td width="50%" valign="top"><img src="assets/weino.png" width="52" alt="Weino Driver icon"><br><a href="https://play.google.com/store/apps/details?id=app.weino.driver"><b>Weino Driver</b></a><br>Driver app of a food delivery system, with live location (demo project).<br><sub>Flutter · Riverpod · Supabase · MapLibre</sub></td>
+<td width="50%" valign="top"><img src="assets/dhaw.png" width="52" alt="Dhaw icon"><br><a href="https://play.google.com/store/apps/details?id=app.dhaw"><b>Dhaw</b></a><br>Solar battery monitor over Bluetooth LE.<br><sub>Flutter · Bluetooth LE</sub></td>
 </tr>
 </table>
 
@@ -33,13 +33,11 @@ The source of these apps is private. I am happy to walk you through the code on 
 
 ## How I work
 
-| | |
-|---|---|
-| **Architecture** | Feature-first Clean Architecture, with BLoC or Riverpod |
-| **Backend** | Supabase, Firebase, REST APIs. API keys stay on the server, never in the app |
-| **Quality** | Automated tests and GitHub Actions CI |
-| **Interfaces** | Arabic (RTL) and English |
-| **Release** | Signing, Data Safety, privacy policy, and fixing rejections until approval |
+- **Architecture:** Feature-first Clean Architecture, with BLoC or Riverpod
+- **Backend:** Supabase, Firebase, REST APIs. API keys stay on the server, never in the app
+- **Quality:** Automated tests and GitHub Actions CI
+- **Interfaces:** Arabic (RTL) and English
+- **Release:** Signing, Data Safety, privacy policy, and fixing rejections until approval
 
 ## Need an app built, fixed or published?
 
