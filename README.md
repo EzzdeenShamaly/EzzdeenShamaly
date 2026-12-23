@@ -1,89 +1,46 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:0175C2&height=200&section=header&text=Ezzdeen%20Shamaly&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Clean%20Architecture&descAlignY=55&descSize=18" width="100%"/>
+<a href="https://ezzdeenshamaly.github.io"><img src="assets/banner.png" width="100%" alt="Ezzdeen Shamaly, Flutter developer. 6 apps live on Google Play, 200+ apps published for clients."></a>
 
-<a href="https://www.linkedin.com/in/ezzdeen-shamaly">
-<img src="https://readme-typing-svg.demolab.com/?lines=Flutter+Developer+%7C+Apps+Live+on+Google+Play;Clean+Architecture+%26+SOLID+Principles;Open+for+Freelance+%26+Junior+Roles;Based+in+Gaza%2C+Palestine+%F0%9F%87%B5%F0%9F%87%B8&font=Fira+Code&center=true&width=600&height=45&color=0175C2&vCenter=true&size=22"/>
-</a>
+<p align="center">
+<a href="https://ezzdeenshamaly.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge"></a>
+<a href="https://ezzdeenshamaly.github.io/cv/Ezzdeen-Shamaly-CV-EN.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-0f766e?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/ezzdeen-shamaly"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-132320?style=for-the-badge"></a>
+<a href="https://wa.me/970597074703"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-132320?style=for-the-badge"></a>
+<a href="mailto:ezzdeenshamali@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-132320?style=for-the-badge"></a>
+</p>
 
-📲 Shipped **Nazzel** — an Arabic-first Android video saver, [live on Google Play](https://play.google.com/store/apps/details?id=app.nazzel). Background downloads, automatic resume across network loss, and on-device merging of separate video/audio streams. Flutter · BLoC · sqflite · feature-first Clean Architecture.
+I build Flutter apps and take them all the way to the store: design, code, tests, signing, store listing and review. I also publish apps for other developers and companies, and fix the ones Google Play or the App Store rejected.
 
-🛍️ Shipped **NovaModest** — an Arabic-first e-commerce app for a client in Saudi Arabia, [live on Google Play](https://play.google.com/store/apps/details?id=com.novamodest.store), with an admin dashboard for the shop owner.
+## Live on Google Play
 
-🚀 Co-built Wasiati, a digital Islamic will platform — Flutter frontend with Riverpod, go_router, Dio, Passkey/WebAuthn auth, and Stripe billing. Ranked top 50 of 500+ submissions at the Gaza Stars innovation competition.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/kamsoura.png" width="56" align="left" hspace="12" alt="KamSoura icon"><a href="https://play.google.com/store/apps/details?id=app.kamsoura"><b>KamSoura</b></a><br>AI calorie tracker for Arabic food. Snap a plate, get its calories.<br><sub>Flutter · BLoC · Supabase · Claude API</sub></td>
+<td width="50%" valign="top"><img src="assets/englizyati.png" width="56" align="left" hspace="12" alt="Englizyati icon"><a href="https://play.google.com/store/apps/details?id=app.englizyati"><b>Englizyati</b></a><br>English speaking practice with AI and speech-to-text.<br><sub>Flutter · Claude API · Speech-to-text</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/nazzel.png" width="56" align="left" hspace="12" alt="Nazzel icon"><a href="https://play.google.com/store/apps/details?id=app.nazzel"><b>Nazzel</b></a><br>Video saver with background downloads. 1,000+ downloads, 4.5★.<br><sub>Flutter · BLoC · sqflite</sub></td>
+<td width="50%" valign="top"><img src="assets/novamodest.png" width="56" align="left" hspace="12" alt="NovaModest icon"><a href="https://play.google.com/store/apps/details?id=com.novamodest.store"><b>NovaModest</b></a><br>Fashion store for a client in Saudi Arabia, with an admin dashboard.<br><sub>Flutter · BLoC · Supabase</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/weino.png" width="56" align="left" hspace="12" alt="Weino Driver icon"><a href="https://play.google.com/store/apps/details?id=app.weino.driver"><b>Weino Driver</b></a><br>Driver app of a food delivery system, with live location (demo project).<br><sub>Flutter · Riverpod · Supabase · MapLibre</sub></td>
+<td width="50%" valign="top"><img src="assets/dhaw.png" width="56" align="left" hspace="12" alt="Dhaw icon"><a href="https://play.google.com/store/apps/details?id=app.dhaw"><b>Dhaw</b></a><br>Solar battery monitor over Bluetooth LE.<br><sub>Flutter · Bluetooth LE</sub></td>
+</tr>
+</table>
 
-🧱 Comfortable applying Clean Architecture (data/domain/application/presentation layers) on real, multi-feature apps — not just tutorials.
+**Team project:** Wasiati, a digital Islamic will platform. I built the Flutter frontend: Riverpod, Passkey/WebAuthn sign-in and Stripe billing. Top 50 of 500+ at the Gaza Stars competition.
 
-💬 Ask me about Flutter architecture, state management, or Firebase/Supabase integration.
+The source of these apps is private. I am happy to walk you through the code on a call.
 
-</div>
+## How I work
 
-### So... what do I actually build?
+| | |
+|---|---|
+| **Architecture** | Feature-first Clean Architecture, with BLoC or Riverpod |
+| **Backend** | Supabase, Firebase, REST APIs. API keys stay on the server, never in the app |
+| **Quality** | Automated tests and GitHub Actions CI |
+| **Interfaces** | Arabic (RTL) and English |
+| **Release** | Signing, Data Safety, privacy policy, and fixing rejections until approval |
 
-Flutter apps with a real backbone — feature-based Clean Architecture (data / domain / application / presentation), Riverpod for state, and REST APIs wired through Dio.
+## Need an app built, fixed or published?
 
-My work usually involves:
-
-- Structuring features so they scale without turning into a folder maze
-- Wiring up authentication that goes beyond email/password — Passkey/WebAuthn, Google Sign-In
-- Talking to real backend APIs, not just Firebase shortcuts
-- Making bilingual apps (Arabic/English, RTL-aware) feel native in both directions
-- Reading someone else's architecture decisions and actually respecting them
-
-<div align="left">
-
-### 🧰 The mobile toolbox
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,apple,firebase,sqlite,git,github,githubactions,figma" />
-
-</div>
-
-**Flutter & architecture**
-
-`Flutter` · `Dart` · `Clean Architecture` · `MVVM` · `Repository Pattern`
-
-**State management**
-
-`BLoC` · `Cubit` · `Riverpod` · `Provider`
-
-**Data & connectivity**
-
-`Dio` · `REST APIs` · `WebSockets` · `Hive` · `SQLite` · `SharedPreferences`
-
-**Cloud & integrations**
-
-`Firebase` · `FCM` · `Google Maps` · `RevenueCat` · `Payments` · `Deep Links`
-
-**Delivery & collaboration**
-
-`Git` · `GitHub Actions` · `Codemagic` · `JIRA` · `Postman` · `Figma`
-
-### ⭐ Featured Projects
-
-**[NovaModest](https://github.com/EzzdeenShamaly/nova_modest)** — an Arabic-first modest-fashion store, built end to end for a client in Saudi Arabia and **[live on Google Play](https://play.google.com/store/apps/details?id=com.novamodest.store)**. Flutter + Supabase, BLoC, go_router, Freezed, feature-first Clean Architecture — catalog, cart, checkout, addresses and orders, plus an admin dashboard for the shop owner. I handled the Play Console release end to end.
-
-**Wasiati** — a digital Islamic will platform. My role: the Flutter frontend, in a full monorepo product (Flutter + NestJS + Terraform) built with a team. Passkey/WebAuthn auth, Riverpod, Stripe billing. Top 50 of 500+ at Gaza Stars.
-
-### Currently
-
-```yaml
-building:
-  - The Flutter frontend for Wasiati
-  - New Flutter apps, shipped to Google Play one at a time
-
-learning:
-  - Advanced Riverpod patterns
-  - Backend fundamentals (to speak the same language as backend teammates)
-
-open to:
-  - Freelance Flutter work
-  - Junior Flutter Developer roles
-```
-
-<div align="center">
-
-### Connect
-
-<a href="https://www.linkedin.com/in/ezzdeen-shamaly"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:ezzdeenshamali@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0175C2,100:02569B&height=100&section=footer" width="100%"/>
-</div>
+I am open to freelance work and remote Flutter roles. [Message me on WhatsApp](https://wa.me/970597074703) or [send an email](mailto:ezzdeenshamali@gmail.com).
