@@ -1,4 +1,4 @@
-<a href="https://ezzdeenshamaly.github.io"><img src="assets/banner.png" width="100%" alt="Ezzdeen Shamaly, Flutter developer. 6 apps live on Google Play, 200+ apps published for clients."></a>
+<a href="https://ezzdeenshamaly.github.io"><img src="assets/banner.png" width="100%" alt="Ezzdeen Shamaly, Flutter developer. 7 apps live on Google Play, 200+ apps published for clients."></a>
 
 <p align="center">
 <a href="https://ezzdeenshamaly.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge"></a>
@@ -24,6 +24,9 @@ I build Flutter apps and take them all the way to the store: design, code, tests
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/weino-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/weino-showcase/main/images/cover.png" width="100%" alt="Weino: Food delivery system with live tracking (demo project)"></a><br><b>Weino</b> · Food delivery system with live tracking (demo project)<br><a href="https://play.google.com/store/apps/details?id=app.weino.driver">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/weino-showcase">Screens and details</a></td>
 <td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/dhaw-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/dhaw-showcase/main/images/cover.png" width="100%" alt="Dhaw: Solar battery monitor over Bluetooth"></a><br><b>Dhaw</b> · Solar battery monitor over Bluetooth<br><a href="https://play.google.com/store/apps/details?id=app.dhaw">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/dhaw-showcase">Screens and details</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/EzzdeenShamaly/tahaddi-showcase"><img src="https://raw.githubusercontent.com/EzzdeenShamaly/tahaddi-showcase/main/images/cover.png" width="100%" alt="Tahaddi: Arabic football trivia game with online 1v1 matches"></a><br><b>Tahaddi</b> · Arabic football trivia game, online 1v1<br><a href="https://play.google.com/store/apps/details?id=com.ezzdeenshamaly.tahaddi">Google Play</a> · <a href="https://github.com/EzzdeenShamaly/tahaddi-showcase">Screens and details</a></td>
 </tr>
 </table>
 
