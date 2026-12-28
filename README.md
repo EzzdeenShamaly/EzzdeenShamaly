@@ -4,6 +4,7 @@
 <a href="https://ezzdeenshamaly.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge"></a>
 <a href="https://ezzdeenshamaly.github.io/cv/Ezzdeen-Shamaly-CV-EN.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-0f766e?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/ezzdeen-shamaly"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-132320?style=for-the-badge"></a>
+<a href="https://x.com/EzzdeenShamaly"><img alt="X" src="https://img.shields.io/badge/X-132320?style=for-the-badge"></a>
 <a href="https://wa.me/970597074703"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-132320?style=for-the-badge"></a>
 <a href="mailto:ezzdeenshamali@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-132320?style=for-the-badge"></a>
 </p>
